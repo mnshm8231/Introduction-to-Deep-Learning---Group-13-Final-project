@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Checkpoints
+*.pth
+
+# Outputs
+results/
+checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+#dataset
+data/
